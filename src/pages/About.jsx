@@ -11,14 +11,14 @@ const PRACTICES = [
 export default function About() {
   return (
     <>
-      <PageHead file="orange_tree_landscape.jpg" portrait="orange_tree_portrait.jpg" title="About us" text="A Nagpur family, working with the land for decades." />
+      <PageHead file="orange_tree_landscape.webp" portrait="orange_tree_portrait.webp" title="About us" text="A Nagpur family, working with the land for decades." />
       <section className="section wrap split">
         <div>
           <h2>Our family, our farm</h2>
           <p>Deshkar's Organics grows out of a family business that has been running for decades in the orange belt of Vidarbha. We are now bringing it online so that you can order from the people who grow your food.</p>
           <p>Our main crop is the Mrug Bahar orange, which flowers with the June rains and is picked from mid-February to the end of March. We also bring you wheat and chana.</p>
         </div>
-        <Photo className="tall" file="orange_ripened_portrait.jpg" alt="Ripe oranges on the branch" />
+        <Photo className="tall" file="orange_ripened_portrait.webp" alt="Ripe oranges on the branch" />
       </section>
       <section className="section tint">
         <div className="wrap">

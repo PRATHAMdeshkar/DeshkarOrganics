@@ -7,7 +7,7 @@ export default function Products() {
   const { count, subtotal } = useShop();
   return (
     <>
-      <PageHead file="orange_tree_landscape.jpg" title="Our produce" text="Fruit and harvest from our family farm." />
+      <PageHead file="orange_tree_landscape.webp" title="Our produce" text="Fruit and harvest from our family farm." />
       <section className="section wrap">
         <ProductGrid />
       </section>

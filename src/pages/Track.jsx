@@ -82,7 +82,7 @@ export default function Track() {
 
   return (
     <>
-      <PageHead file="orange_tree_landscape.jpg" title="Track your order" text="Enter the mobile number you ordered with." />
+      <PageHead file="orange_tree_landscape.webp" title="Track your order" text="Enter the mobile number you ordered with." />
       <section className="section wrap narrow">
         <form className="lookup" onSubmit={search} noValidate>
           <label htmlFor="phone">Mobile number</label>

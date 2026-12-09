@@ -15,8 +15,8 @@ export default function Home() {
           <a className="link" href="#/about">Our story <LuArrowRight /></a>
         </div>
         <div className="collage">
-          <Photo file="orange_zoom.jpg" alt="Close view of a ripe orange" />
-          <Photo file="orange_tree_portrait.jpg" alt="Orange tree with fruit" />
+          <Photo file="orange_zoom.webp" alt="Close view of a ripe orange" />
+          <Photo file="orange_tree_portrait.webp" alt="Orange tree with fruit" />
         </div>
       </section>
 
@@ -46,7 +46,7 @@ export default function Home() {
           <p>A short look at the fruit on the tree, before it is picked, packed in 20 kg crates and sent on its way.</p>
           <a className="link" href="#/sourcing">Where it comes from <LuArrowRight /></a>
         </div>
-        <Video file="orange_video_portrait.mp4" poster="orange_ripened_portrait.jpg" label="Oranges in our orchard" />
+        <Video file="orange_video_portrait.mp4" poster="orange_ripened_portrait.webp" label="Oranges in our orchard" />
       </section>
     </>
   );

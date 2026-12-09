@@ -14,7 +14,7 @@ const JOURNEY = [
 export default function Sourcing() {
   return (
     <>
-      <PageHead file="orange_tree_panorama.jpg" portrait="orange_tree_portrait.jpg" title="Sourced from Nagpur" text="The oranges we bring to your home table come from Vidarbha, Maharashtra." />
+      <PageHead file="orange_tree_panorama.webp" portrait="orange_tree_portrait.webp" title="Sourced from Nagpur" text="The oranges we bring to your home table come from Vidarbha, Maharashtra." />
       <section className="section wrap split map-split">
         <IndiaMap />
         <div>
@@ -22,7 +22,7 @@ export default function Sourcing() {
           <p>Nagpur sits near the centre of India, in the eastern part of Maharashtra known as Vidarbha. The region is known across the country for its oranges.</p>
           <p>Here the Mrug Bahar crop flowers with the June monsoon and ripens through the cool months.</p>
           <a className="btn ghost" href={SITE.mapsUrl} target="_blank" rel="noreferrer"><LuMapPin /> Open in Google Maps</a>
-          <Photo file="orange_tree_landscape2.jpg" alt="Our orange orchard" />
+          <Photo file="orange_tree_landscape2.webp" alt="Our orange orchard" />
         </div>
       </section>
       <section className="section tint">

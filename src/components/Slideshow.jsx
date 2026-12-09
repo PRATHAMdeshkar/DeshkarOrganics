@@ -3,13 +3,13 @@ import { LuArrowRight, LuChevronLeft, LuChevronRight, LuPause, LuPlay } from "re
 import Photo from "./Photo.jsx";
 
 const SLIDES = [
-  { file: "orange_tree_landscape.jpg", portrait: "orange_tree_portrait.jpg", title: "Nagpur oranges, from our trees to your table", text: "A family farm business in Vidarbha, now taking orders online." },
-  { file: "orange_tree_panorama.jpg", portrait: "orange_ripened_portrait.jpg", title: "One season, a full year of care", text: "June flowering to February harvest, tended month by month." },
-  { file: "wheat_landscape.jpg", title: "Grain from the same family fields", text: "Wheat and pulses alongside the orchard." },
-  { file: "green_chana_landscapes.jpg", title: "Fresh green chana", text: "Harvest that goes beyond fruit." },
-  { file: "orange_tree_landscape2.jpg", portrait: "orange_tree_portrait.jpg", title: "Grown with the monsoon", text: "From June to October our orchard depends mainly on rainfall." },
+  { file: "orange_tree_landscape.webp", portrait: "orange_tree_portrait.webp", title: "Nagpur oranges, from our trees to your table", text: "A family farm business in Vidarbha, now taking orders online." },
+  { file: "orange_tree_panorama.webp", portrait: "orange_ripened_portrait.webp", title: "One season, a full year of care", text: "June flowering to February harvest, tended month by month." },
+  { file: "wheat_landscape.webp", title: "Grain from the same family fields", text: "Wheat and pulses alongside the orchard." },
+  { file: "green_chana_landscapes.webp", title: "Fresh green chana", text: "Harvest that goes beyond fruit." },
+  { file: "orange_tree_landscape2.webp", portrait: "orange_tree_portrait.webp", title: "Grown with the monsoon", text: "From June to October our orchard depends mainly on rainfall." },
 ];
-//orange_tree_landscape.jpg orange_tree_panorama
+//orange_tree_landscape.webp orange_tree_panorama
 
 export default function Slideshow() {
   const [index, setIndex] = useState(0);
