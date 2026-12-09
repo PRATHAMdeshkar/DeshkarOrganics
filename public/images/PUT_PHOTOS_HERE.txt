@@ -1,0 +1,15 @@
+Copy these files into this folder, with exactly these names:
+
+green_chana_landscapes.jpg   home slideshow
+orange_ripened_portrait.jpg  slideshow on phones, About, video cover
+orange_tree_landscape.jpg    slideshow, About banner
+orange_tree_landscape2.jpg   slideshow, Sourcing
+orange_tree_panorama.jpg     slideshow, Sourcing banner
+orange_tree_portrait.jpg     phones (slideshow and banners), Home
+orange_video_portrait.mp4    Home, "From the orchard"
+orange_zoom.jpg              Home
+orange_in_crates.jpg         Products and Track Order banners
+wheat_landscape.jpg          slideshow
+wheat_landscape1.jpg         Home, season calendar band
+
+Tip: resize photos to about 1920 px wide (under 400 KB each) so phones load them fast.
