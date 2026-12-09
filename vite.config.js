@@ -1,4 +1,5 @@
 import { defineConfig } from "vite";
 import react from "@vitejs/plugin-react";
 
-export default defineConfig({ plugins: [react()], base:'/' });
+// The site uses the custom domain in CNAME, so assets are served from the domain root.
+export default defineConfig({ plugins: [react()], base: "/" });

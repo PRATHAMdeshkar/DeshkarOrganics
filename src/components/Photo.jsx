@@ -6,6 +6,7 @@ import { useState } from "react";
  */
 export default function Photo({ file, portrait, alt = "", className = "", eager = false }) {
   const [failed, setFailed] = useState(false);
+  const imageBase = `${import.meta.env.BASE_URL}images/`;
   return (
     <div className={`photo ${className}`}>
       {failed ? (
@@ -15,8 +16,8 @@ export default function Photo({ file, portrait, alt = "", className = "", eager 
         </span>
       ) : (
         <picture>
-          {portrait && <source media="(max-width: 700px)" srcSet={`/images/${portrait}`} />}
-          <img src={`/images/${file}`} alt={alt} loading={eager ? "eager" : "lazy"} onError={() => setFailed(true)} />
+          {portrait && <source media="(max-width: 700px)" srcSet={`${imageBase}${portrait}`} />}
+          <img src={`${imageBase}${file}`} alt={alt} loading={eager ? "eager" : "lazy"} onError={() => setFailed(true)} />
         </picture>
       )}
     </div>
@@ -25,14 +26,15 @@ export default function Photo({ file, portrait, alt = "", className = "", eager 
 
 export function Video({ file, poster, label }) {
   const [failed, setFailed] = useState(false);
+  const imageBase = `${import.meta.env.BASE_URL}images/`;
   return (
     <div className="photo video">
       {failed ? (
         <span className="photo-name">{file}</span>
       ) : (
         <video
-          src={`/images/${file}`}
-          poster={`/images/${poster}`}
+          src={`${imageBase}${file}`}
+          poster={`${imageBase}${poster}`}
           controls
           muted
           loop
